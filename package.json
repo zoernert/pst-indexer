@@ -1,0 +1,28 @@
+{
+  "name": "pst-indexer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "PST file indexer for Qdrant with Gemini embeddings",
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.8.2",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "cli-progress": "^3.12.0",
+    "dotenv": "^16.3.1",
+    "lowdb": "^1.0.0",
+    "mailparser": "^3.6.5",
+    "mammoth": "^1.6.0",
+    "mime-types": "^2.1.35",
+    "natural": "^6.8.0",
+    "officeparser": "^4.0.5",
+    "pdf-parse": "^1.1.1",
+    "turndown": "^7.1.2",
+    "uuid": "^11.1.0"
+  }
+}
